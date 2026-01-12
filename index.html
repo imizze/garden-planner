@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HarvestPak Garden Planner</title>
+    <link rel="icon" href="https://harvestpak.com/wp-content/uploads/2025/07/favicon_transparent.png">
+    
+    <script type="importmap">
+{
+  "imports": {
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react-router-dom": "https://aistudiocdn.com/react-router-dom@^7.9.4",
+    "zustand": "https://aistudiocdn.com/zustand@^5.0.8",
+    "zustand/": "https://aistudiocdn.com/zustand@^5.0.8/",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.27.0"
+  }
+}
+</script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      @font-face {
+        font-family: 'NewFarm';
+        src: url('https://raw.githubusercontent.com/imizze/fonts/main/NewFarm-Regular.woff2') format('woff2');
+        font-weight: 400;
+        font-style: normal;
+      }
+      @font-face {
+        font-family: 'NewFarm';
+        src: url('https://raw.githubusercontent.com/imizze/fonts/main/NewFarm-Medium.woff') format('woff');
+        font-weight: 500;
+        font-style: normal;
+      }
+      @font-face {
+        font-family: 'NewFarm';
+        src: url('https://raw.githubusercontent.com/imizze/fonts/main/NewFarm-Bold.woff2') format('woff2');
+        font-weight: 700;
+        font-style: normal;
+      }
+      @font-face {
+        font-family: 'Sirenia';
+        src: url('https://raw.githubusercontent.com/imizze/fonts/main/Sirenia-Regular.woff2') format('woff2');
+        font-weight: 400;
+        font-style: normal;
+      }
+      @font-face {
+        font-family: 'Sirenia';
+        src: url('https://raw.githubusercontent.com/imizze/fonts/main/Sirenia-Semibold.woff2') format('woff2');
+        font-weight: 600;
+        font-style: normal;
+      }
+      html {
+        font-size: 112.5%; /* 18px base */
+      }
+      /* Force Sirenia to be bold/semibold */
+      .font-serif {
+        font-family: 'Sirenia', serif;
+        font-weight: 600; 
+      }
+    </style>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'hp-dark-green': '#0d513a',
+                        'hp-green': '#2ba149',
+                        'hp-orange': '#f5933c',
+                        'hp-brown': '#4d3227',
+                        'hp-cream': '#fffde9',
+                        'hp-yellow': '#f7c914',
+                        'hp-light-green': '#aed141',
+                    },
+                    fontFamily: {
+                        serif: ['Sirenia', 'serif'],
+                        sans: ['NewFarm', 'sans-serif'],
+                    },
+                },
+            },
+        };
+    </script>
+</head>
+<body class="bg-hp-cream">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+</body>
+</html>
